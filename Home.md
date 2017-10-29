@@ -6,5 +6,5 @@
 |Parameter|Description|Required|
 |---------|-----------|--------|
 |username|The username to register the user|Yes|
-|Email|The email address needed for registering|Yes|
+|email|The email address needed for registering|Yes|
 
